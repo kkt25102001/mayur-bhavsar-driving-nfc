@@ -1068,6 +1068,17 @@ ${paymentProofLine}${optionalTxnLine}
 • *Daily Batch Slot:* ${slot}
 ━━━━━━━━━━━━━━━━━━━━━
 📍 *Doorstep Personal Coaching across Surat City*
+
+Please be on time with your vehicle.
+
+Wear comfortable shoes 👟 for better control.
+
+Looking forward to seeing you! 😊
+
+Best regards, 
+Mayur Bhavsar
+Professional Car Driving Trainer
+
 _I have attached my payment screenshot with this booking. Please confirm my slot lock and training schedule!_`;
 
   const encoded = encodeURIComponent(message);
